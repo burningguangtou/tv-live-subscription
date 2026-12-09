@@ -369,8 +369,8 @@
     "title": "四川卫视",
     "uris": [
       "http://120.198.95.220:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&down=1",
-      "https://piccpndks.v.kcdnvip.com/audio/sichuan_2/index.m3u8",
-      "http://101.66.194.29:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0"
+      "http://101.66.194.29:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "https://piccpndks.v.kcdnvip.com/audio/sichuan_2/index.m3u8"
     ]
   },
   {
@@ -411,8 +411,8 @@
     "uris": [
       "https://srs.iyb983.cn/video/CYS/index.m3u8",
       "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#",
-      "http://120.76.248.139/live/bfgd/4200000117.m3u8",
       "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
+      "http://120.76.248.139/live/bfgd/4200000117.m3u8",
       "http://120.76.248.139/live/bfgd/4200000117.m3u8$IPV4•线路2",
       "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8$IPV4•线路4"
     ]
@@ -433,11 +433,11 @@
     "title": "浙江卫视",
     "uris": [
       "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
-      "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?",
-      "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+      "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
+      "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8$IPV4•线路3",
       "http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8",
       "http://120.198.95.220:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&down=1",
-      "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8"
+      "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?"
     ]
   },
   {
