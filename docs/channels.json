@@ -360,12 +360,12 @@
     "name": "陕西卫视",
     "title": "陕西卫视",
     "uris": [
-      "http://stream.snrtv.com/sxbc-star-iloQT3.m3u8",
+      "http://stream.snrtv.com/sxbc-star-gipsJR.m3u8",
       "http://101.66.194.176:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0",
       "http://101.66.198.18:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0",
       "http://101.66.198.184:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "http://stream.snrtv.com/sxbc-star-dtvxG4.m3u8",
-      "http://stream.snrtv.com/sxbc-star-rAFKP3.m3u8"
+      "http://stream.snrtv.com/sxbc-star-iloQT3.m3u8",
+      "http://stream.snrtv.com/sxbc-star-dtvxG4.m3u8"
     ]
   },
   {
@@ -384,9 +384,9 @@
     "title": "天津卫视",
     "uris": [
       "http://120.198.95.220:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&down=1",
+      "https://piccpndks.v.kcdnvip.com/audio/tianjin_2/index.m3u8",
       "http://36.136.38.87:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
       "http://222.169.85.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "https://piccpndks.v.kcdnvip.com/audio/tianjin_2/index.m3u8",
       "http://mg.hmysapp.cn:177/偷源狗/卫视/天津卫视.php?id=301$IPV4•线路6"
     ]
   },
@@ -440,11 +440,11 @@
     "title": "浙江卫视",
     "uris": [
       "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
+      "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+      "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8$IPV4•线路3",
       "http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8",
       "http://120.198.95.220:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&down=1",
-      "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
-      "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
-      "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8"
+      "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8"
     ]
   },
   {
