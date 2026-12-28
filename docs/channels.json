@@ -360,12 +360,12 @@
     "name": "陕西卫视",
     "title": "陕西卫视",
     "uris": [
-      "http://stream.snrtv.com/sxbc-star-bgsuU2.m3u8",
+      "http://stream.snrtv.com/sxbc-star-sxC058.m3u8",
       "http://101.66.194.176:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0",
       "http://101.66.198.18:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0",
       "http://101.66.198.184:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "http://stream.snrtv.com/sxbc-star-aoCEW0.m3u8",
-      "http://stream.snrtv.com/sxbc-star-hmnqWZ.m3u8"
+      "http://stream.snrtv.com/sxbc-star-bgsuU2.m3u8",
+      "http://stream.snrtv.com/sxbc-star-aoCEW0.m3u8"
     ]
   },
   {
@@ -416,10 +416,10 @@
     "title": "延边卫视",
     "uris": [
       "https://srs.iyb983.cn/video/CYS/index.m3u8",
-      "http://120.76.248.139/live/bfgd/4200000117.m3u8",
-      "http://120.76.248.139/live/bfgd/4200000117.m3u8$IPV4•线路2",
-      "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
       "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#",
+      "http://120.76.248.139/live/bfgd/4200000117.m3u8",
+      "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
+      "http://120.76.248.139/live/bfgd/4200000117.m3u8$IPV4•线路2",
       "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8$IPV4•线路3"
     ]
   },
@@ -440,11 +440,11 @@
     "title": "浙江卫视",
     "uris": [
       "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
-      "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
-      "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8$IPV4•线路3",
+      "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+      "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
       "http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8",
       "http://120.198.95.220:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&down=1",
-      "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8"
+      "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8"
     ]
   },
   {
